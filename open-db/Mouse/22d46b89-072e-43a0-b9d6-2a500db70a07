@@ -1,9 +1,6 @@
 {
     "opendb_id": "22d46b89-072e-43a0-b9d6-2a500db70a07",
-    "weight": {
-      "description": "Weight of the mouse in grams",
-      "type": ["number", "null"]
-    },
+    "weight": 61,
     "dimensions": {
       "description": "Mouse dimensions",
       "type": ["object", "null"],
